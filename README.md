@@ -18,14 +18,6 @@
 **Polylab (2023 – Actual)**  
 Fundador y director de estudio de diseño y manufactura en **impresión 3D sustentable** (PLA biodegradable), desarrollando prototipos, alianzas institucionales y proyectos para el sector público y privado.
 
-<br>
-
-![Ciencia Política](https://img.shields.io/badge/Ciencia_Política-111111?style=flat-square)
-![Polylab 3D](https://img.shields.io/badge/Polylab_3D-E11D48?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
-
 </td>
 <td width="50%" valign="top">
 
