@@ -3,6 +3,9 @@
     <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161B22" stroke-width="1"/>
     </pattern>
+    <clipPath id="penguin-box">
+      <rect x="744" y="14" width="132" height="54" rx="2"/>
+    </clipPath>
   </defs>
 
   <!-- Canvas -->
@@ -12,27 +15,83 @@
   <!-- Left Swiss Accent Bar -->
   <rect x="0" y="0" width="6" height="176" fill="#E11D48"/>
 
-  <!-- Top Metadata Bar -->
-  <text x="32" y="36" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5">
+  <!-- Top Metadata & Status (Left) -->
+  <text x="32" y="32" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5">
     INDEX // @MRDETAN   ·   LOS MOCHIS, SINALOA, MX
   </text>
 
-  <!-- Status Pill -->
-  <rect x="668" y="20" width="204" height="24" rx="2" fill="#161B22" stroke="#E11D48" stroke-width="1"/>
-  <circle cx="684" cy="32" r="3.5" fill="#E11D48"/>
-  <text x="696" y="36" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">
+  <rect x="32" y="42" width="196" height="22" rx="2" fill="#161B22" stroke="#E11D48" stroke-width="1"/>
+  <circle cx="46" cy="53" r="3" fill="#E11D48"/>
+  <text x="56" y="57" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">
     STATUS: BUSCANDO EMPLEO
   </text>
 
-  <line x1="32" y1="54" x2="872" y2="54" stroke="#21262D" stroke-width="1"/>
+  <!-- Mini Animated Penguin Waddle-Slide (Upper Right Corner) -->
+  <g clip-path="url(#penguin-box)">
+    <!-- Sky -->
+    <rect x="744" y="14" width="132" height="54" fill="#0E2A5A"/>
+    <rect x="744" y="28" width="132" height="24" fill="#22488E" opacity="0.7"/>
+    <!-- Iceberg / Distant Peak -->
+    <polygon points="756,50 772,30 788,50" fill="#B4CCEC" opacity="0.5"/>
+    <polygon points="780,50 794,35 808,50" fill="#E4EEFC" opacity="0.4"/>
+    <!-- Ice Shelf & Slope -->
+    <polygon points="744,50 818,50 844,62 744,62" fill="#EEF4FF"/>
+    <polygon points="744,54 816,54 842,68 744,68" fill="#A4BCDC"/>
+    <!-- Sea -->
+    <rect x="832" y="58" width="44" height="10" fill="#164C84"/>
+    <rect x="832" y="62" width="44" height="6" fill="#2A6AA8"/>
+
+    <!-- Animated Penguin -->
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="752,36; 784,36; 808,38; 828,48; 846,54; 846,54; 752,36"
+        keyTimes="0; 0.35; 0.55; 0.72; 0.85; 0.95; 1"
+        dur="4.5s"
+        repeatCount="indefinite" />
+      <!-- Waddle / Slide tilt -->
+      <g>
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          values="-5 6 8; 5 6 8; -5 6 8; 75 6 8; 75 6 8; 0 6 8"
+          keyTimes="0; 0.2; 0.4; 0.55; 0.9; 1"
+          dur="4.5s"
+          repeatCount="indefinite" />
+        <!-- Body -->
+        <rect x="2" y="2" width="7" height="11" rx="2" fill="#0E1018"/>
+        <!-- Belly -->
+        <rect x="4" y="5" width="4" height="7" rx="1" fill="#F4F6FA"/>
+        <!-- Eye -->
+        <rect x="6" y="3" width="1.5" height="1.5" fill="#FFFFFF"/>
+        <!-- Beak -->
+        <rect x="9" y="4" width="3" height="2" fill="#FF9A1A"/>
+        <!-- Feet -->
+        <rect x="3" y="13" width="2" height="1.5" fill="#FF9A1A"/>
+        <rect x="6" y="13" width="2" height="1.5" fill="#FF9A1A"/>
+      </g>
+    </g>
+
+    <!-- Water Splash -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.78;0.84;0.94;1" dur="4.5s" repeatCount="indefinite"/>
+      <rect x="844" y="52" width="2" height="2" fill="#FFFFFF"/>
+      <rect x="850" y="50" width="2" height="2" fill="#C4DCF4"/>
+      <rect x="856" y="53" width="2" height="2" fill="#FFFFFF"/>
+    </g>
+  </g>
+  <rect x="744" y="14" width="132" height="54" rx="2" stroke="#30363D" stroke-width="1"/>
+
+  <line x1="32" y1="78" x2="876" y2="78" stroke="#21262D" stroke-width="1"/>
 
   <!-- Main Swiss Typography -->
-  <text x="32" y="114" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">
+  <text x="32" y="128" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">
     RAMSSES GARCÍA<tspan fill="#E11D48">.</tspan>
   </text>
 
   <!-- Subtitle -->
-  <text x="34" y="146" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="1.5">
+  <text x="34" y="156" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="1.5">
     POLITÓLOGO  ·  FUNDADOR DE POLYLAB  ·  TECNOLOGÍA CÍVICA
   </text>
 </svg>
