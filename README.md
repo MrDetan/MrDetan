@@ -13,7 +13,7 @@
 
 ### `01 / PERFIL & POLYLAB`
 
-**Politólogo** egresado de la Universidad Autónoma de Sinaloa (UAS), con experiencia en administración pública, análisis territorial/electoral y desarrollo de plataformas cívicas de código abierto.
+Especializado en análisis legislativo, gestión de proyectos y herramientas digitales aplicadas a datos electorales y participación ciudadana.
 
 **Polylab (2023 – Actual)**  
 Fundador y director de estudio de diseño y manufactura en **impresión 3D sustentable** (PLA biodegradable), desarrollando prototipos, alianzas institucionales y proyectos para el sector público y privado.
