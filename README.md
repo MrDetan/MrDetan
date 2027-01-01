@@ -23,9 +23,7 @@ Fundador y director de estudio de diseño y manufactura en **impresión 3D suste
 
 ### `02 / ACTIVIDAD EN GITHUB`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MrDetan&show_icons=false&hide_border=true&bg_color=0d1117&title_color=E11D48&text_color=e6edf3)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MrDetan&layout=compact&hide_border=true&bg_color=0d1117&title_color=E11D48&text_color=e6edf3)
+![Actividad en GitHub](./assets/stats.svg)
 
 </td>
 </tr>
