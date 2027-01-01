@@ -3,8 +3,8 @@
     <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161B22" stroke-width="1"/>
     </pattern>
-    <clipPath id="penguin-box">
-      <rect x="744" y="14" width="132" height="54" rx="2"/>
+    <clipPath id="ascii-box">
+      <rect x="656" y="12" width="220" height="60" rx="2"/>
     </clipPath>
   </defs>
 
@@ -26,67 +26,77 @@
     STATUS: BUSCANDO EMPLEO
   </text>
 
-  <!-- Mini Animated Penguin Waddle-Slide (Upper Right Corner) -->
-  <g clip-path="url(#penguin-box)">
-    <!-- Sky -->
-    <rect x="744" y="14" width="132" height="54" fill="#0E2A5A"/>
-    <rect x="744" y="28" width="132" height="24" fill="#22488E" opacity="0.7"/>
-    <!-- Iceberg / Distant Peak -->
-    <polygon points="756,50 772,30 788,50" fill="#B4CCEC" opacity="0.5"/>
-    <polygon points="780,50 794,35 808,50" fill="#E4EEFC" opacity="0.4"/>
-    <!-- Ice Shelf & Slope -->
-    <polygon points="744,50 818,50 844,62 744,62" fill="#EEF4FF"/>
-    <polygon points="744,54 816,54 842,68 744,68" fill="#A4BCDC"/>
-    <!-- Sea -->
-    <rect x="832" y="58" width="44" height="10" fill="#164C84"/>
-    <rect x="832" y="62" width="44" height="6" fill="#2A6AA8"/>
+  <!-- Authentic Animated ASCII Art: Penguin Waddle-Slide (Upper Right) -->
+  <g clip-path="url(#ascii-box)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" xml:space="preserve">
+    <!-- Night Sky Terminal Backdrop -->
+    <rect x="656" y="12" width="220" height="60" fill="#0A1628"/>
 
-    <!-- Animated Penguin -->
-    <g>
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        values="752,36; 784,36; 808,38; 828,48; 846,54; 846,54; 752,36"
-        keyTimes="0; 0.35; 0.55; 0.72; 0.85; 0.95; 1"
-        dur="4.5s"
-        repeatCount="indefinite" />
-      <!-- Waddle / Slide tilt -->
+    <!-- Twinkling ASCII Stars -->
+    <text x="664" y="23" fill="#7A9CCC">·   *        ·     +      ·   *    ·</text>
+    <text x="676" y="23" fill="#FFFFFF" opacity="0.2">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.6s" repeatCount="indefinite"/>·            *            ·</text>
+
+    <!-- Distant ASCII Icebergs -->
+    <text x="664" y="34" fill="#3C6AB0">   /\        /^\            </text>
+    <text x="664" y="43" fill="#5D87C2">  /░░\  /\  /░░░\           </text>
+
+    <!-- Ice Shelf & Slope (Unicode Block Shading) -->
+    <text x="656" y="53" fill="#EEF4FF">▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▀▄       </text>
+    <text x="656" y="62" fill="#A4BCDC">█████████████████████▀▄     </text>
+    <text x="656" y="71" fill="#6A92CC">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</text>
+
+    <!-- Animated ASCII Sea Waves -->
+    <text x="786" y="62" fill="#3C82C4">~≈~≈~≈~≈~≈~≈~≈~</text>
+    <text x="786" y="71" fill="#1E538A">≈~≈~≈~≈~≈~≈~≈~≈</text>
+    <text x="786" y="62" fill="#C4DCF4" opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>≈~≈~≈~≈~≈~≈~≈~≈</text>
+
+    <!-- Animated ASCII Penguin: Waddle Phase (0% -> 46%) -->
+    <g opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.45;0.46;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="668,26; 752,26; 752,26" keyTimes="0;0.46;1" dur="5s" repeatCount="indefinite"/>
+
+      <!-- Walk Frame A -->
       <g>
-        <animateTransform
-          attributeName="transform"
-          type="rotate"
-          values="-5 6 8; 5 6 8; -5 6 8; 75 6 8; 75 6 8; 0 6 8"
-          keyTimes="0; 0.2; 0.4; 0.55; 0.9; 1"
-          dur="4.5s"
-          repeatCount="indefinite" />
-        <!-- Body -->
-        <rect x="2" y="2" width="7" height="11" rx="2" fill="#0E1018"/>
-        <!-- Belly -->
-        <rect x="4" y="5" width="4" height="7" rx="1" fill="#F4F6FA"/>
-        <!-- Eye -->
-        <rect x="6" y="3" width="1.5" height="1.5" fill="#FFFFFF"/>
-        <!-- Beak -->
-        <rect x="9" y="4" width="3" height="2" fill="#FF9A1A"/>
-        <!-- Feet -->
-        <rect x="3" y="13" width="2" height="1.5" fill="#FF9A1A"/>
-        <rect x="6" y="13" width="2" height="1.5" fill="#FF9A1A"/>
+        <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0" dur="2.3s" calcMode="discrete" repeatCount="indefinite"/>
+        <text x="0" y="9" fill="#FFFFFF"> (o<tspan fill="#FF9A1A">&gt;</tspan></text>
+        <text x="0" y="18" fill="#E6EDF3">//\</text>
+        <text x="0" y="25" fill="#FF9A1A">V_/_</text>
+      </g>
+
+      <!-- Walk Frame B -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0;1;0;1;0;1;0;1" dur="2.3s" calcMode="discrete" repeatCount="indefinite"/>
+        <text x="0" y="9" fill="#FFFFFF"> (o<tspan fill="#FF9A1A">&gt;</tspan></text>
+        <text x="0" y="18" fill="#E6EDF3">/()\</text>
+        <text x="0" y="25" fill="#FF9A1A"> /| </text>
       </g>
     </g>
 
-    <!-- Water Splash -->
+    <!-- Animated ASCII Penguin: Belly Slide Phase (46% -> 76%) -->
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.78;0.84;0.94;1" dur="4.5s" repeatCount="indefinite"/>
-      <rect x="844" y="52" width="2" height="2" fill="#FFFFFF"/>
-      <rect x="850" y="50" width="2" height="2" fill="#C4DCF4"/>
-      <rect x="856" y="53" width="2" height="2" fill="#FFFFFF"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.45;0.46;0.75;0.76;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="752,41; 752,41; 776,43; 816,56; 816,56" keyTimes="0;0.46;0.56;0.76;1" dur="5s" repeatCount="indefinite"/>
+      <text x="0" y="8" fill="#FFFFFF" transform="rotate(18)">___(o<tspan fill="#FF9A1A">&gt;</tspan></text>
+      <text x="-10" y="6" fill="#C4DCF4" opacity="0.7">≈≈</text>
+    </g>
+
+    <!-- Animated ASCII Splash Phase (74% -> 90%) -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0.6;0;0" keyTimes="0;0.73;0.75;0.84;0.90;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/>
+      <text x="814" y="47" fill="#FFFFFF">\ | /</text>
+      <text x="811" y="55" fill="#C4DCF4">· ~*~ ·</text>
     </g>
   </g>
-  <rect x="744" y="14" width="132" height="54" rx="2" stroke="#30363D" stroke-width="1"/>
 
-  <line x1="32" y1="78" x2="876" y2="78" stroke="#21262D" stroke-width="1"/>
+  <!-- Crisp Swiss Border around ASCII Window -->
+  <rect x="656" y="12" width="220" height="60" rx="2" stroke="#30363D" stroke-width="1"/>
+  <rect x="656" y="12" width="220" height="2" fill="#E11D48"/>
+
+  <line x1="32" y1="80" x2="876" y2="80" stroke="#21262D" stroke-width="1"/>
 
   <!-- Main Swiss Typography -->
-  <text x="32" y="128" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">
+  <text x="32" y="130" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">
     RAMSSES GARCÍA<tspan fill="#E11D48">.</tspan>
   </text>
 
