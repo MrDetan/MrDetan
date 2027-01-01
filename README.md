@@ -1,24 +1,27 @@
 ![Ramsses García — Politólogo · Fundador de Polylab · Tecnología Cívica](./assets/header.svg)
 
-> **Disponible para nuevas oportunidades** en análisis político/electoral, gestión pública, proyectos cívicos y desarrollo de herramientas digitales.
+<br>
+
+**Politólogo orientado a datos y tecnología cívica.** Combino análisis electoral y gestión pública con el desarrollo de plataformas abiertas y manufactura sustentable.  
+<sub>**Abierto a nuevas oportunidades laborales** en análisis político/electoral, gestión de proyectos, gobierno digital o desarrollo web.</sub>
 
 ---
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="52%" valign="top">
 
-### `01 / PERFIL & POLYLAB`
+### 01 — PERFIL & POLYLAB
 
-Especializado en análisis legislativo, gestión de proyectos y herramientas digitales aplicadas a datos electorales y participación ciudadana.
+Egresado de **Ciencia Política (UAS)** con experiencia en administración pública, análisis legislativo y construcción de herramientas digitales para participación ciudadana.
 
-**Polylab (2023 – Actual)**  
-Fundador y director de estudio de diseño y manufactura en **impresión 3D sustentable** (PLA biodegradable), desarrollando prototipos, alianzas institucionales y proyectos para el sector público y privado.
+**Polylab · Fundador y Director (2023 – Actual)**  
+Estudio de diseño y manufactura en **impresión 3D sustentable** (PLA biodegradable). Desarrollo de prototipos, vinculación institucional (IMJU Ahome) y producción para sector público y privado.
 
 </td>
-<td width="50%" valign="top">
+<td width="48%" valign="top">
 
-### `02 / ACTIVIDAD EN GITHUB`
+### 02 — ACTIVIDAD EN GITHUB
 
 ![Actividad en GitHub](./assets/stats.svg)
 
@@ -28,17 +31,21 @@ Fundador y director de estudio de diseño y manufactura en **impresión 3D suste
 
 ---
 
-### `03 / PROYECTOS DESTACADOS`
+### 03 — PROYECTOS DESTACADOS
 
-| # | Repositorio | Descripción | Stack |
-| :--- | :--- | :--- | :--- |
-| `01` | **[oficios-ahome](https://github.com/MrDetan/oficios-ahome)** | Directorio cívico, mapa interactivo y plataforma comunitaria para el Municipio de Ahome (`oficiosahome.online`). | `JavaScript` |
-| `02` | **[atlas-electoral-ahome-dtto02](https://github.com/MrDetan/atlas-electoral-ahome-dtto02)** | Atlas Electoral 2024 unificado (Alcaldía de Ahome + Diputación Federal Distrito 02) para consulta por sección. | `JavaScript` |
-| `03` | **[Ramsses-Garcia-Portafolio](https://github.com/MrDetan/Ramsses-Garcia-Portafolio)** | Portafolio web editorial, dossier curricular y archivo de proyectos ([ver sitio](https://mrdetan.github.io/Ramsses-Garcia-Portafolio/)). | `TypeScript` |
-| `04` | **[cubot-x3-watchface-studio](https://github.com/MrDetan/cubot-x3-watchface-studio)** | Estudio minimalista en localhost para diseñar, previsualizar y cargar carátulas. | `Python` |
+| # | Proyecto | Enfoque | Descripción | Stack |
+| :---: | :--- | :--- | :--- | :--- |
+| **01** | **[oficios-ahome](https://github.com/MrDetan/oficios-ahome)** | Civic Tech | Directorio cívico, mapa interactivo y plataforma comunitaria para Ahome ([oficiosahome.online](https://oficiosahome.online)). | `JavaScript` |
+| **02** | **[atlas-electoral-ahome-dtto02](https://github.com/MrDetan/atlas-electoral-ahome-dtto02)** | Electoral | Atlas Electoral 2024 unificado (Alcaldía de Ahome + Diputación Federal Dtto. 02) por sección. | `JavaScript` |
+| **03** | **[Ramsses-Garcia-Portafolio](https://github.com/MrDetan/Ramsses-Garcia-Portafolio)** | Editorial | Portafolio web, dossier curricular y archivo de proyectos ([ver sitio](https://mrdetan.github.io/Ramsses-Garcia-Portafolio/)). | `TypeScript` |
+| **04** | **[cubot-x3-watchface-studio](https://github.com/MrDetan/cubot-x3-watchface-studio)** | Tooling | Estudio local minimalista para diseñar, previsualizar y cargar carátulas de smartwatch. | `Python` |
 
 ---
 
-### `04 / CONTACTO`
+### 04 — CONTACTO & DISPONIBILIDAD
 
-`EMAIL` **[gmramgarcia@gmail.com](mailto:gmramgarcia@gmail.com)** · `GITHUB` **[@MrDetan](https://github.com/MrDetan)** · `DISPONIBILIDAD` **Inmediata**
+| Canal | Enlace |
+| :--- | :--- |
+| **Correo** | [gmramgarcia@gmail.com](mailto:gmramgarcia@gmail.com) |
+| **Portafolio** | [mrdetan.github.io/Ramsses-Garcia-Portafolio](https://mrdetan.github.io/Ramsses-Garcia-Portafolio/) |
+| **Disponibilidad** | Inmediata · Presencial (Los Mochis, Sin.) o Remoto |
