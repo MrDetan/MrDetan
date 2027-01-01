@@ -37,7 +37,7 @@ Fundador y director de estudio de diseño y manufactura en **impresión 3D suste
 | :--- | :--- | :--- | :--- |
 | `01` | **[oficios-ahome](https://github.com/MrDetan/oficios-ahome)** | Directorio cívico, mapa interactivo y plataforma comunitaria para el Municipio de Ahome (`oficiosahome.online`). | `JavaScript` |
 | `02` | **[atlas-electoral-ahome-dtto02](https://github.com/MrDetan/atlas-electoral-ahome-dtto02)** | Atlas Electoral 2024 unificado (Alcaldía de Ahome + Diputación Federal Distrito 02) para consulta por sección. | `JavaScript` |
-| `03` | **[MrDetan.github.io](https://github.com/MrDetan/MrDetan.github.io)** | Portafolio web editorial, dossier curricular y archivo de proyectos. | `TypeScript` |
+| `03` | **[Ramsses-Garcia-Portafolio](https://github.com/MrDetan/Ramsses-Garcia-Portafolio)** | Portafolio web editorial, dossier curricular y archivo de proyectos ([ver sitio](https://mrdetan.github.io/Ramsses-Garcia-Portafolio/)). | `TypeScript` |
 | `04` | **[cubot-x3-watchface-studio](https://github.com/MrDetan/cubot-x3-watchface-studio)** | Estudio minimalista en localhost para diseñar, previsualizar y cargar carátulas. | `Python` |
 
 ---
