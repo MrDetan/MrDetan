@@ -1,7 +1,4 @@
-<sup>`INDEX // @MRDETAN` · `LOS MOCHIS, SINALOA, MX` · `STATUS: BUSCANDO EMPLEO`</sup>
-
-# RAMSSES GARCÍA
-**Politólogo · Fundador de Polylab · Tecnología Cívica**
+![Ramsses García — Politólogo · Fundador de Polylab · Tecnología Cívica](./assets/header.svg)
 
 > **Disponible para nuevas oportunidades** en análisis político/electoral, gestión pública, proyectos cívicos y desarrollo de herramientas digitales.
 
